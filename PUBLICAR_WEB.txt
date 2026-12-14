@@ -1,0 +1,7 @@
+FlexoCurve Industrial 4.2 — distribución web estática
+
+Publicación: extraer el ZIP, subir el contenido completo de la carpeta a la raíz del alojamiento estático (index.html, ui.css y todos los .js). No requiere compilación, servidor de aplicación ni API. En Netlify se puede usar la carga manual de la carpeta; en GitHub Pages, publicar desde la raíz de la rama configurada. Utilizar HTTPS. Alternativamente, Abrir_FlexoCurve.html contiene todo el código y puede renombrarse index.html para una distribución de archivo único.
+
+Pruebas: 18 comprobaciones matemáticas existentes superadas. Interfaz con recursos incrustados comprobada en Chromium a 320, 390, 768 y 1440 px: ejemplo, cálculo, tabla, exportación CSV y selector móvil; sin desbordamiento global ni errores JS en ese recorrido. El entorno bloqueó la navegación HTTP local, por lo que la publicación efectiva y Safari/iOS físico aún no se han probado.
+
+Privacidad: esta aplicación calcula en el navegador; no incluye backend, cuentas de usuario, sincronización ni almacenamiento central. Los proyectos se guardan mediante descarga JSON. Evitar publicar datos de planta en el repositorio; usar controles de acceso del alojamiento si se requiere acceso privado. La aplicación sigue siendo candidata a validación industrial, no homologada.
